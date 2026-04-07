@@ -66,5 +66,6 @@ let student = {
     group: "2P1-9-24"
 };
 
+let car = new Object()
 
 
